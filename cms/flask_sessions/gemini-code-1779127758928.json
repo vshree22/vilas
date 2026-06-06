@@ -1,0 +1,23 @@
+[
+  {
+    "user_id": "6e8f48bd246778ed27bd2b0a18c229ef",
+    "is_permanent": true,
+    "name": "VILAS BHANDARI",
+    "email": "vilasbhandari.cv24@rvce.edu.in",
+    "role": "consumer"
+  },
+  {
+    "user_id": "7be5d4a9c618adbe0798b6c760ed995f",
+    "is_permanent": true,
+    "name": "User 3210",
+    "email": "9876543210@viavs.in",
+    "role": "consumer"
+  },
+  {
+    "user_id": "43ecc4429410ab5d37d9c6636d46db93",
+    "is_permanent": true,
+    "name": "User 3210",
+    "email": "9876543210@viavs.in",
+    "role": "consumer"
+  }
+]
